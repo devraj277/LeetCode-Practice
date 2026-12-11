@@ -10,10 +10,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/devraj277/LeetCode-Practice/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/devraj277/LeetCode-Practice/tree/master/1518-water-bottles) |
 | [2235-add-two-integers](https://github.com/devraj277/LeetCode-Practice/tree/master/2235-add-two-integers) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/devraj277/LeetCode-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Array
 |  |
 | ------- |
@@ -79,4 +81,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/devraj277/LeetCode-Practice/tree/master/0682-baseball-game) |
 | [1518-water-bottles](https://github.com/devraj277/LeetCode-Practice/tree/master/1518-water-bottles) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devraj277/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Recursion
+|  |
+| ------- |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
