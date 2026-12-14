@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/devraj277/LeetCode-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Array
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/devraj277/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/devraj277/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/devraj277/LeetCode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
+| [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/devraj277/LeetCode-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/devraj277/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Trie
@@ -86,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/devraj277/LeetCode-Practice/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Backtracking
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
