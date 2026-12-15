@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/devraj277/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/devraj277/LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/devraj277/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/devraj277/LeetCode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
@@ -94,5 +95,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/devraj277/LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
