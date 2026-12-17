@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/devraj277/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
 | [0217-contains-duplicate](https://github.com/devraj277/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0682-baseball-game](https://github.com/devraj277/LeetCode-Practice/tree/master/0682-baseball-game) |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/devraj277/LeetCode-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/devraj277/LeetCode-Practice/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/devraj277/LeetCode-Practice/tree/master/1672-richest-customer-wealth) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/devraj277/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/devraj277/LeetCode-Practice/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -105,4 +107,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
