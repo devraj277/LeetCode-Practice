@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/devraj277/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/devraj277/LeetCode-Practice/tree/master/0040-combination-sum-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/devraj277/LeetCode-Practice/tree/master/0217-contains-duplicate) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/devraj277/LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
 | [0202-happy-number](https://github.com/devraj277/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/devraj277/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/devraj277/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
 | [1672-richest-customer-wealth](https://github.com/devraj277/LeetCode-Practice/tree/master/1672-richest-customer-wealth) |
 ## String
 |  |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/devraj277/LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/devraj277/LeetCode-Practice/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/devraj277/LeetCode-Practice/tree/master/0040-combination-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/devraj277/LeetCode-Practice/tree/master/0131-palindrome-partitioning) |
 | [0784-letter-case-permutation](https://github.com/devraj277/LeetCode-Practice/tree/master/0784-letter-case-permutation) |
@@ -144,4 +148,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/devraj277/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/devraj277/LeetCode-Practice/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
